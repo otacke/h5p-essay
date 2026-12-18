@@ -59,10 +59,7 @@ H5P.Essay = function (Question) {
         notEnoughChars: 'You must enter at least @chars characters!',
         messageSave: 'saved',
         ariaYourResult: 'You got @score out of @total points',
-        ariaNavigatedToSolution: 'Navigated to newly included sample solution after textarea.',
-        ariaCheck: 'Check the answers.',
-        ariaShowSolution: 'Show the solution. You will be provided with a sample solution.',
-        ariaRetry: 'Retry the task. You can improve your previous answer if the author allowed that.'
+        ariaNavigatedToSolution: 'Navigated to newly included sample solution after textarea.'
       },
       config);
     this.contentId = contentId;
@@ -256,7 +253,7 @@ H5P.Essay = function (Question) {
       that.showSolutions();
       that.internalShowSolutionsCall = false;
     }, false, {
-      'aria-label': this.params.ariaShowSolution
+      'aria-label': this.params.showSolution
     }, {
       styleType: 'secondary',
       icon: 'show-solutions'
@@ -266,7 +263,7 @@ H5P.Essay = function (Question) {
     that.addButton('check-answer', that.params.checkAnswer, function () {
       that.handleCheckAnswer();
     }, this.params.behaviour.enableCheckButton, {
-      'aria-label': this.params.ariaCheck
+      'aria-label': this.params.checkAnswer
     }, {
       contentData: this.extras,
       textIfSubmitting: this.params.submitAnswer,
@@ -277,7 +274,7 @@ H5P.Essay = function (Question) {
     that.addButton('try-again', that.params.tryAgain, function () {
       that.resetTask({ skipClear: true });
     }, false, {
-      'aria-label': this.params.ariaRetry
+      'aria-label': this.params.tryAgain
     }, {
       styleType: 'secondary',
       icon: 'retry'

@@ -282,18 +282,6 @@
       "label": "Nabigazio-mezua (ez da erakusten)",
       "description": "Irakurgailuetarako erabilerraztasun testua",
       "default": "Testu-eremuaren ondoren duela gutxi gehitutako adibidezko erantzunera nabigatuta."
-    },
-    {
-      "label": "\"Egiaztatu\" botoiaren laguntza-teknologientzako etiketa",
-      "default": "Egiaztatu erantzunak."
-    },
-    {
-      "label": "\"Erakutsi emaitza\" botoiaren laguntza-teknologientzako etiketa",
-      "default": "Erakutsi emaitza. Adibiderako erantzun bat emango zaizu."
-    },
-    {
-      "label": "\"Saiatu berriro\" botoiaren laguntza-teknologientzako etiketa",
-      "default": "Ataza berriz egiten saiatu. Egileak baimenduz gero zure aurreko erantzunaren emaitza hobetu dezakezu."
     }
   ]
 }

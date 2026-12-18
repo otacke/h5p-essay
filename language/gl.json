@@ -282,18 +282,6 @@
       "label": "Mensaxe de navegación (non amosado)",
       "description": "Texto de accesibilidade usado para os lectores de pantalla",
       "default": "Navegaches ao exemplo de solución recentemente incluído despois da área de texto."
-    },
-    {
-      "label": "Descrición para as tecnoloxías de asistencia do botón \"Comprobar\"",
-      "default": "Comproba as respostas."
-    },
-    {
-      "label": "Descrición para as tecnoloxías de asistencia do botón \"Amosar Solución\"",
-      "default": "Amosar solución. Proporcionarase un exemplo de solución."
-    },
-    {
-      "label": "Descrición para as tecnoloxías de asistencia do botón \"Reintentar\"",
-      "default": "Reintenta a tarefa. Podes mellorar a resposta anterior se o autor o permite."
     }
   ]
 }

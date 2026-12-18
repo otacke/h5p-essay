@@ -282,18 +282,6 @@
       "label": "Mensaje de navegación (no mostrado)",
       "description": "Texto de accesibilidad usado para lectores en voz alta",
       "default": "Navegado a solución de muestra recientemente incluida después de área de texto."
-    },
-    {
-      "label": "Descripción de tecnología asistiva para botón \"Comprobar\"",
-      "default": "Comprobar las respuestas."
-    },
-    {
-      "label": "Descripción de tecnología asistiva para botón \"Mostrar solución\"",
-      "default": "Mostrar solución. Se le proporcionará una solución de muestra."
-    },
-    {
-      "label": "Descripción de tecnología asistiva para botón \"Reintentar\"",
-      "default": "Reintentar la tarea. Puede mejorar su respuesta anterior si el autor lo permitió."
     }
   ]
 }

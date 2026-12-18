@@ -282,18 +282,6 @@
       "label": "Navigációs üzenet (nem jelenik meg)",
       "description": "Szövegfelolvasók számára használt helyettesítő szöveg",
       "default": "Átlépve a szövegbeviteli mező után újonnan megjelent minta megoldásra."
-    },
-    {
-      "label": "\"Ellenőrzés\" gomb leírása támogató-segítő eszközöknek",
-      "default": "Válaszok ellenőrzése."
-    },
-    {
-      "label": "\"Megoldás mutatása\" gomb leírása támogató-segítő eszközöknek",
-      "default": "Megoldás mutatása. Egy minta megoldás fog megjelenni."
-    },
-    {
-      "label": "\"Újra\" gomb leírása támogató-segítő eszközöknek",
-      "default": "Feladat újrapróbálása. Javíthatja az előző válaszát, ha a készítő ezt engedélyezte."
     }
   ]
 }

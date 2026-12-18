@@ -282,18 +282,6 @@
       "label": "Navigatie bericht (niet getoond)",
       "description": "Toegankelijkheidstekst voor schermlezers",
       "default": "Genavigeerd naar recent ingevoegde voorbeeld oplossing na het tekstinvoerveld."
-    },
-    {
-      "label": "Ondersteunende technologie beschrijving voor \"Controleer\"-knop",
-      "default": "Controleer de antwoorden."
-    },
-    {
-      "label": "Ondersteunende technologie beschrijving voor \"Toon oplossing\"-knop",
-      "default": "Toon oplossing. Je krijgt een voorbeeld oplossing aangeboden."
-    },
-    {
-      "label": "Ondersteunende technologie beschrijving voor \"Opnieuw\"-knop",
-      "default": "Probeer de opdracht opnieuw. Je kunt je vorige antwoord verbeteren als de auteur dat toestaat."
     }
   ]
 }

@@ -282,18 +282,6 @@
       "label": "Navigationsmeldung (nicht angezeigt)",
       "description": "Anzeigetext für Readspeakers (Barrierefreiheit)",
       "default": "Unterhalb des Texteingabefeldes wurde eine Musterlösung eingefügt. Dorthin navigiert."
-    },
-    {
-      "label": "Beschreibung des \"Überprüfen\"-Buttons (für Hilfsmittel zur Barrierefreiheit)",
-      "default": "Die Antwort überprüfen."
-    },
-    {
-      "label": "Beschreibung des \"Lösung anzeigen\"-Buttons (für Hilfsmittel zur Barrierefreiheit)",
-      "default": "Lösung anzeigen. Du erhältst dann eine Musterlösung."
-    },
-    {
-      "label": "Beschreibung des \"Wiederholen\"-Buttons (für Hilfsmittel zur Barrierefreiheit)",
-      "default": "Wiederhole die Aufgabe. Du kannst deine vorherige Antwort verbessern, sofern dies für diese Aufgabe erlaubt ist."
     }
   ]
 }

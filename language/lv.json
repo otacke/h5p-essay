@@ -282,18 +282,6 @@
       "label": "Navigācijas ziņojums (netiek parādīts)",
       "description": "Pieejamības teksts, ko izmanto asistīvās tehnoloģijas",
       "default": "Pāriets uz jaunveidoto parauga risinājumu pēc teksta apgabala."
-    },
-    {
-      "label": "Pogas \"Pārbaudīt\" apraksts asistīvajām tehnoloģijām",
-      "default": "Pārbaudīt atbildes."
-    },
-    {
-      "label": "Asistīvo tehnoloģiju apraksts pogai \"Rādīt risinājumu\"",
-      "default": "Parādīt risinājumu. Jums tiks nodrošināts risinājuma paraugs."
-    },
-    {
-      "label": "Pogas \"Mēģināt vēlreiz\" apraksts asistīvajām tehnoloģijām",
-      "default": "Mēģināt vēlreiz izpildīt uzdevumu. Jūs varat uzlabot savu iepriekšējo atbildi, ja autors to atļāvis."
     }
   ]
 }

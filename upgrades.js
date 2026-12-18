@@ -18,6 +18,23 @@ H5PUpgrades['H5P.Essay'] = (function () {
         parameters.ariaNavigatedToSolution = 'Navigated to newly included sample solution after textarea.';
 
         finished(null, parameters, extras);
+      },
+
+      /**
+       * Asynchronous content upgrade hook.
+       *
+       * Remove the obsolete aria label parameters for the action buttons.
+       * The visible button labels are used as accessible names now.
+       *
+       * @param {object} parameters
+       * @param {function} finished
+       */
+      7: function (parameters, finished, extras) {
+        delete parameters?.ariaCheck;
+        delete parameters?.ariaShowSolution;
+        delete parameters?.ariaRetry;
+
+        finished(null, parameters, extras);
       }
     }
   };

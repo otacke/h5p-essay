@@ -282,18 +282,6 @@
       "label": "Navigation message (not displayed)",
       "description": "Accessibility text used for readspeakers",
       "default": "Navigated to newly included sample solution after textarea."
-    },
-    {
-      "label": "Mygtuko „Tikrinti“ pagalbinės technologijos aprašymas",
-      "default": "Check the answers."
-    },
-    {
-      "label": "Mygtuko „Rodyti sprendimą“ pagalbinės technologijos aprašymas",
-      "default": "Rodyti sprendimą. You will be provided with a sample solution."
-    },
-    {
-      "label": "Assistive technology description for \"Retry\" button",
-      "default": "Retry the task. You can improve your previous answer if the author allowed that."
     }
   ]
 }

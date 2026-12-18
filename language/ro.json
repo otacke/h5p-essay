@@ -282,18 +282,6 @@
       "label": "Mesaj de navigare (nu este afișat)",
       "description": "Text de accesibilitate folosit pentru cititoarele de ecran",
       "default": "S-a navigat la exemplul de soluție nou inclus după zona de text."
-    },
-    {
-      "label": "Descriere pentru tehnologia asistivă a butonului „Verifică”",
-      "default": "Verifică răspunsurile."
-    },
-    {
-      "label": "Descriere pentru tehnologia asistivă a butonului „Arată soluția”",
-      "default": "Arată soluția. Vi se va oferi un exemplu de soluție."
-    },
-    {
-      "label": "Descriere pentru tehnologia asistivă a butonului „Reîncearcă”",
-      "default": "Reîncearcă sarcina. Puteți îmbunătăți răspunsul anterior dacă autorul a permis acest lucru."
     }
   ]
 }
